@@ -1,0 +1,20 @@
+GitHub Classroom student template contents:
+docs/github_classroom_student_template_readme.md
+docs/student_hosted_quickstart.md
+docs/student_guides/project_workbench_guide.md
+docs/student_guides/ax_project_workbench_guide.md
+models/artifacts/improved_surrogates/oracle_model_metadata.json
+notebooks/02_project_bo_workbench.ipynb
+notebooks/03_project_ax_workbench.ipynb
+notebooks/helpers/__init__.py
+notebooks/helpers/acquisition.py
+notebooks/helpers/ax_experiment.py
+notebooks/helpers/bo_models.py
+notebooks/helpers/design_space.py
+notebooks/helpers/gcs_export.py
+notebooks/helpers/oracle_client.py
+notebooks/helpers/plotting.py
+notebooks/helpers/run_state.py
+.devcontainer/devcontainer.json
+.devcontainer/post-create.sh
+.gitignore

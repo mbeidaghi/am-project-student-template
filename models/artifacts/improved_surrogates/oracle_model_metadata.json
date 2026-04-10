@@ -1,0 +1,73 @@
+{
+  "model_name": "extra_trees",
+  "target_name": "CriticalEfficiency",
+  "feature_columns": [
+    "TargetHeight",
+    "WallThickness",
+    "AveragePerimeter",
+    "WallAngle",
+    "x1",
+    "x2",
+    "x3",
+    "x4",
+    "x5",
+    "x6",
+    "x7",
+    "x8"
+  ],
+  "bounds": {
+    "TargetHeight": {
+      "minimum": 10.35311878,
+      "maximum": 33.88470846
+    },
+    "WallThickness": {
+      "minimum": 0.48245614,
+      "maximum": 1.0
+    },
+    "AveragePerimeter": {
+      "minimum": 49.23288667,
+      "maximum": 301.0180095
+    },
+    "WallAngle": {
+      "minimum": 0.0,
+      "maximum": 76.28310587
+    },
+    "x1": {
+      "minimum": 0.0,
+      "maximum": 389.0280809
+    },
+    "x2": {
+      "minimum": 0.0,
+      "maximum": 1.2
+    },
+    "x3": {
+      "minimum": 0.0,
+      "maximum": 1.137600185
+    },
+    "x4": {
+      "minimum": -0.857799977,
+      "maximum": 0.990800323
+    },
+    "x5": {
+      "minimum": -0.857799977,
+      "maximum": 0.990800323
+    },
+    "x6": {
+      "minimum": 0.0,
+      "maximum": 6.283185307
+    },
+    "x7": {
+      "minimum": 0.0,
+      "maximum": 3.141592654
+    },
+    "x8": {
+      "minimum": 0.0,
+      "maximum": 0.157894737
+    }
+  },
+  "uncertainty_kind": "proxy_tree_ensemble_std",
+  "uncertainty_description": "Proxy confidence from the standard deviation of predictions across individual trees. This is not a calibrated probabilistic uncertainty estimate.",
+  "model_artifact_path": "models/artifacts/improved_surrogates/selected_oracle_model.joblib",
+  "selection_metadata_path": "models/artifacts/improved_surrogates/model_selection_metadata.json",
+  "bounds_source_dataset": "data/processed/aggregated_pla_geometry_dataset.csv"
+}
